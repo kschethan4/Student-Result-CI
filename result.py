@@ -17,3 +17,4 @@ def calculate_result(marks):
         "average": average,
         "status": status
     }
+# Testing automatic Jenkins build trigger
